@@ -1,0 +1,48 @@
+.wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.btn {
+  padding: 14px 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.1s;
+  letter-spacing: 0.01em;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+.word {
+  background: #1A3557;
+  color: white;
+}
+
+.word:not(:disabled):hover {
+  background: #224470;
+}
+
+.pdf {
+  background: #C0392B;
+  color: white;
+}
+
+.pdf:not(:disabled):hover {
+  background: #A93226;
+}
+
+@media (max-width: 400px) {
+  .wrap { grid-template-columns: 1fr; }
+}

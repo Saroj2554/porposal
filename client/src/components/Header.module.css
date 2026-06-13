@@ -1,0 +1,18 @@
+.banner {
+  background: #1A3557;
+  color: white;
+  text-align: center;
+  padding: 28px 20px 22px;
+}
+
+.banner h1 {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.banner p {
+  font-size: 13px;
+  color: #A8D4EA;
+}

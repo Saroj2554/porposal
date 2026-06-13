@@ -1,0 +1,27 @@
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.status {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.info    { background: #E8F4FA; color: #0D7EA8; }
+.success { background: #E6F4EA; color: #1B6B2F; }
+.error   { background: #FDE8E8; color: #C0392B; }
+
+@media (max-width: 500px) {
+  .row { grid-template-columns: 1fr; }
+}
